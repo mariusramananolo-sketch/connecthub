@@ -1,0 +1,50 @@
+import { TeamMember } from '../../types';
+
+export const MOCK_TEAM: TeamMember[] = [
+  {
+    id: 'tm-1',
+    fullName: 'Claire RAZAFINDRAKOTO',
+    role: 'Responsable des partenariats',
+    email: 'c.razafindrakoto@connecthub-org.mg',
+    phone: '+261 34 11 452 10',
+    department: 'Direction des Partenariats & Relations',
+    initials: 'CR',
+    avatarUrl: '/src/assets/images/avatar_claire_razafindrakoto_1796422969973.jpg',
+  },
+  {
+    id: 'tm-2',
+    fullName: 'Hery ANDRIANARIVO',
+    role: 'Chargé de relations institutionnelles',
+    email: 'h.andrianarivo@connecthub-org.mg',
+    phone: '+261 34 22 618 45',
+    department: 'Relations Institutionnelles',
+    initials: 'HA',
+  },
+  {
+    id: 'tm-3',
+    fullName: 'Miora RAKOTOMALALA',
+    role: 'Responsable de programme',
+    email: 'm.rakotomalala@connecthub-org.mg',
+    phone: '+261 32 45 901 22',
+    department: 'Programmes & Collaborations',
+    initials: 'MR',
+  },
+  {
+    id: 'tm-4',
+    fullName: 'Tiana RASOAMANANA',
+    role: 'Coordinateur',
+    email: 't.rasoamanana@connecthub-org.mg',
+    phone: '+261 33 78 304 19',
+    department: 'Coordination Régionale',
+    initials: 'TR',
+  },
+  {
+    id: 'tm-5',
+    fullName: 'Jean-Luc RANDRIANASOLO',
+    role: 'Administrateur',
+    email: 'jl.randrianasolo@connecthub-org.mg',
+    phone: '+261 34 09 715 80',
+    department: 'Secrétariat Général',
+    initials: 'JR',
+  },
+];
